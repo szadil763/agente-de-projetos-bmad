@@ -1,0 +1,340 @@
+{
+ "schema": "b6-puppet/1",
+ "character_id": "lia",
+ "display_name": "Lia",
+ "binding_version": 2,
+ "coordinate_system": {
+  "feet_origin": [
+   0,
+   0
+  ],
+  "x": "right",
+  "y": "down",
+  "units": "local painted stage pixels",
+  "body_origin": "fixed pelvis with separately world-planted ankles"
+ },
+ "views": {
+  "front": {
+   "facing": "forward",
+   "sprites": {
+    "body": {
+     "path": "front/body.png",
+     "sha256": "992bd3c9ef9dfecf3389c2116f2f372ff61c53b654a24e5d0ffb55e8034288da",
+     "image_to_local": [
+      [
+       0.28,
+       0,
+       -54.60000000000001
+      ],
+      [
+       0,
+       0.28,
+       -300.16
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    "head": {
+     "path": "front/head.png",
+     "sha256": "838d6dff8a59591edf5a94efb2f5c0895bc8c52bc8b021869a7cdb4d87edac50",
+     "image_to_local": [
+      [
+       0.28,
+       0,
+       -75.60000000000001
+      ],
+      [
+       0,
+       0.28,
+       -473.76000000000005
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "arms": {
+    "left": {
+     "socket": [
+      -42.28,
+      -263.2
+     ],
+     "exit_normal": [
+      0.0,
+      1.0
+     ],
+     "exit_center": [
+      -42.28,
+      -239.4
+     ],
+     "outlet_segment": [
+      [
+       -50.68,
+       -246.4
+      ],
+      [
+       -33.88,
+       -232.4
+      ]
+     ],
+     "lengths": [
+      34,
+      32
+     ],
+     "pole": -1,
+     "upper_angle_range_deg": [
+      70,
+      115
+     ],
+     "elbow_bend_range_deg": [
+      5,
+      115
+     ],
+     "max_ik_offset": 64,
+     "ink_width": 3.6,
+     "hand_radius": 7,
+     "layer": "front",
+     "cuff": {
+      "path": "front/cuff-left.png",
+      "sha256": "74ddc9268f96c3dc72d15caa08847a392f3711e1412479fa9def737abacef6a4",
+      "image_to_local": [
+       [
+        0.28,
+        0,
+        -54.60000000000001
+       ],
+       [
+        0,
+        0.28,
+        -300.16
+       ],
+       [
+        0,
+        0,
+        1
+       ]
+      ]
+     },
+     "poses": {
+      "rest": [
+       90,
+       10
+      ],
+      "reach": [
+       105,
+       65
+      ],
+      "offer": [
+       90,
+       110
+      ],
+      "receive": [
+       102,
+       95
+      ],
+      "retract": [
+       95,
+       40
+      ]
+     }
+    },
+    "right": {
+     "socket": [
+      43.96,
+      -263.2
+     ],
+     "exit_normal": [
+      0.0,
+      1.0
+     ],
+     "exit_center": [
+      43.96,
+      -239.4
+     ],
+     "outlet_segment": [
+      [
+       52.36,
+       -246.4
+      ],
+      [
+       35.56,
+       -232.4
+      ]
+     ],
+     "lengths": [
+      34,
+      32
+     ],
+     "pole": 1,
+     "upper_angle_range_deg": [
+      70,
+      115
+     ],
+     "elbow_bend_range_deg": [
+      5,
+      115
+     ],
+     "max_ik_offset": 64,
+     "ink_width": 3.6,
+     "hand_radius": 7,
+     "layer": "front",
+     "cuff": {
+      "path": "front/cuff-right.png",
+      "sha256": "3d27e035a7d6a12e77381ed0c171e52b24a468c7466092290b2a949ad27e553d",
+      "image_to_local": [
+       [
+        0.28,
+        0,
+        -54.60000000000001
+       ],
+       [
+        0,
+        0.28,
+        -300.16
+       ],
+       [
+        0,
+        0,
+        1
+       ]
+      ]
+     },
+     "poses": {
+      "rest": [
+       90,
+       10
+      ],
+      "reach": [
+       75,
+       65
+      ],
+      "offer": [
+       90,
+       110
+      ],
+      "receive": [
+       78,
+       95
+      ],
+      "retract": [
+       85,
+       40
+      ]
+     }
+    }
+   },
+   "legs": {
+    "left": {
+     "hip": [
+      -17.64,
+      -127.4
+     ],
+     "ankle": [
+      -14.0,
+      -15.4
+     ],
+     "ink_width": 3.6,
+     "foot_size": [
+      14,
+      5
+     ],
+     "foot_asset": {
+      "path": "front/leg-left.png",
+      "sha256": "0d64863f943e4e93c947c4dc3f16c0a0adaf3513b59066fc2b5365d1a41fdb23",
+      "image_to_local": [
+       [
+        0.28,
+        0,
+        -33.32
+       ],
+       [
+        0,
+        0.28,
+        -110.60000000000001
+       ],
+       [
+        0,
+        0,
+        1
+       ]
+      ]
+     }
+    },
+    "right": {
+     "hip": [
+      20.44,
+      -127.4
+     ],
+     "ankle": [
+      17.64,
+      -15.4
+     ],
+     "ink_width": 3.6,
+     "foot_size": [
+      14,
+      5
+     ],
+     "foot_asset": {
+      "path": "front/leg-right.png",
+      "sha256": "dec0b0b7c7a92f99bff158c1b9ad8e4260af1023fb807c94a4ba4d6d5376daba",
+      "image_to_local": [
+       [
+        0.28,
+        0,
+        -22.12
+       ],
+       [
+        0,
+        0.28,
+        -110.60000000000001
+       ],
+       [
+        0,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "ink_color": "#1b1722",
+   "head_anchor": [
+    0.98,
+    -290.64
+   ],
+   "neck_attachment": {
+    "mount_polygon": [
+     [
+      -8.82,
+      -295.68
+     ],
+     [
+      10.78,
+      -295.68
+     ],
+     [
+      10.78,
+      -292.32
+     ],
+     [
+      -8.82,
+      -292.32
+     ]
+    ],
+    "min_overlap_fraction": 0.5,
+    "min_overlap_thickness": 2
+   }
+  }
+ },
+ "arm_depth_order": [
+  "left",
+  "right"
+ ]
+}
