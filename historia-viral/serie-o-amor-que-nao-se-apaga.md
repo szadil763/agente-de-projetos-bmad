@@ -10,11 +10,13 @@ Nenhum roteiro garante viralização. O que aumenta a chance: gancho nos 2 prime
 - O tom é de empatia, sem julgar ninguém. O público comenta mais quando pode ficar dos dois lados ("ele errou?", "ela errou?").
 - Perfil que viraliza com esse tipo de conteúdo: "storytime" narrado, imagens ilustradas ou IA com estilo único (sem rostos reais), voz calma, legenda grande.
 
-## Identidade da série
-- **Nome:** O Amor Que Não Se Apaga (parte 1/7, 2/7...).
-- **Narração:** primeira pessoa, voz da Lia, tom íntimo e baixo.
-- **Visual:** ilustração em aquarela/ink, paleta quente (marrom, âmbar), fábrica no começo e luz dourada no fim. Legenda grande, uma linha por vez, fonte Archivo Black.
-- **Som:** piano suave, um som de máquina de fábrica no EP1, silêncio antes das frases fortes.
+## Identidade da série (mesmo formato do vídeo do Léo)
+- **Formato:** igual ao "Léo de Amanhã": vertical 9:16, personagens stickman de cabeça redonda e careca, olhos pesados, desenho de tinta sobre papel creme, cenários em aquarela simples, puppets animados do B6.
+- **Elenco:** Lia (camiseta e cabelo preso, olhos grandes), Davi (camisa de operário da metalúrgica, olhos castanhos com um detalhe azul), o filho (pequeno e depois adolescente) e a mãe da Lia. Cada um com pacote de puppet próprio, como o Léo.
+- **Cenários:** fábrica, cinema, cozinha da mãe, esquina, quarto, hospital, rua à noite, cozinha do reencontro.
+- **Narração:** voz rápida, em primeira pessoa, em português, com legenda grande de uma linha em Archivo Black (45–50 px, contorno escuro).
+- **Humor:** o estilo meme dá leveza, então o drama é contado com um toque de ironia leve nos momentos de cena (os bilhetinhos, a cara dele sem reconhecê-la). As partes pesadas (gravidez, ligação, perdão) ficam sérias e sem piada.
+- **Duração:** 34 s por episódio na versão de teste, para manter o mesmo ritmo.
 - **Chamada fixa no fim:** "Segue pra parte X. Você teria perdoado?"
 
 ---
