@@ -7,6 +7,7 @@ W,H,FPS,DUR=720,1280,30,34.0
 ch=R.load_character('characters/leo/package.json'); pup=R.Puppet(ch,'front','leo')
 def bg(n): return cv2.resize(cv2.cvtColor(cv2.imread(f'imagens/{n}.png'),cv2.COLOR_BGR2RGB),(W,H),interpolation=cv2.INTER_AREA)
 sala,dourado,quarto,corredor=bg('sala-noite'),bg('espaco-dourado'),bg('quarto-manha'),bg('corredor')
+amp=R.Puppet(R.load_character('characters/leo_amanha/package.json'),'front','amanha')
 fila=[R.Puppet(ch,'front',f'leo{i}') for i in range(5)]
 # Léo de Amanhã recortado (fundo papel conectado às bordas)
 im=cv2.cvtColor(cv2.imread('imagens/leo-amanha-frente.png'),cv2.COLOR_BGR2RGB)
@@ -55,6 +56,11 @@ def frame(t):
     actors=[]
     if t<29.7:
         pl=[[1.5,0,lx],[0,1.5,1180],[0,0,1]]
+        if scene2:
+            k=smooth((t-6.5)/0.5)
+            aa='offer' if t>8.4 else 'rest'; ap=0.5+0.35*math.sin(t*2.4) if t>8.4 else 1.0
+            if t>=12.2: aa,ap='reach',0.5+0.3*math.sin(t*1.8)
+            actors.append(amp.pose(placement=[[1.5,0,230],[0,1.5,1180+(1-k)*60],[0,0,1]],action=aa,phase=ap,head_angle_deg=math.sin(t*1.3)*4,frame_index=fi,allow_cut=True))
         actors.append(pup.pose(placement=pl,action=act,phase=ph,head_angle_deg=hd,frame_index=fi,allow_cut=True))
     else:
         k=smooth((t-29.7)/1.0); n=1+int(min(4,(t-29.9)/0.5)) if t>=29.9 else 1
@@ -64,7 +70,7 @@ def frame(t):
             a2='reach' if (i==0 and t>33.0) else 'rest'; p2=0.5 if a2=='reach' else 1.0
             actors.append(fila[i].pose(placement=pl,action=a2,phase=p2,head_angle_deg=(hd if i==0 else 0)+(8 if i==0 and t>33 else 0),frame_index=fi,allow_cut=True))
     r=R.render_scene((W,H),actors,frame_index=fi)
-    if scene2 and t<18.2:
+    if False:
         k=smooth((t-6.5)/0.5); fl=math.sin(t*3)*6
         a2=amanha.copy(); a2[...,3]*=k
         over(base,a2,60,int(380+fl+(1-k)*40))
@@ -76,7 +82,7 @@ def frame(t):
         if s_<=t<e: out=caption(out,tx)
     return out
 p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','audio/narracao.wav','-t',str(DUR),'-af','apad',
- '-c:v','libx264','-pix_fmt','yuv420p','-crf','18','-c:a','aac','-b:a','160k','-shortest','teste/leo-de-amanha_34s.mp4'],stdin=subprocess.PIPE)
+ '-c:v','libx264','-pix_fmt','yuv420p','-crf','18','-c:a','aac','-b:a','160k','-shortest','teste/leo-de-amanha_34s_v2.mp4'],stdin=subprocess.PIPE)
 n=int(DUR*FPS)
 for i in range(n):
     fr=frame(i/FPS); p.stdin.write(fr.tobytes())

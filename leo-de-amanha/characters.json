@@ -7,6 +7,13 @@
       "views": [
         "front"
       ]
+    },
+    {
+      "id": "leo_amanha",
+      "package": "characters/leo_amanha/package.json",
+      "views": [
+        "front"
+      ]
     }
   ],
   "rigid_cast": []
