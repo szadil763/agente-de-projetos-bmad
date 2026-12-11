@@ -52,7 +52,7 @@ Eu ainda não sabia, / mas aquele amor escondido ia me custar caro. // E o prime
 ---
 
 ## Notas de produção
-- **Duração:** ~780 palavras de narração. Falada em ritmo de conversa, dá de 4:50 a 5:10. Se o áudio sair maior, corte pelo bloco 1:10–1:50.
+- **Duração:** ~608 palavras de narração, cerca de 4 min falada em ritmo de conversa. Se o áudio sair maior, corte pelo bloco 1:10–1:50.
 - **Legendas:** uma linha por vez, trocando a cada 2 a 3 s (cerca de 110 legendas), em Archivo Black, igual ao filme do Léo.
 - **Humor x emoção:** o humor leve fica nos blocos 1:10–1:50 e 1:50–2:40. O bloco 3:30–4:10 é sério.
 - **Plataforma:** vídeo de 5 min não entra como YouTube Shorts (limite de 3 min). Publique-o como vídeo vertical normal no YouTube, no TikTok e no Reels, e corte 3 trechos de 40 a 60 s (gancho, bilhetinhos, "Era casado") para Shorts, com chamada para o episódio completo.
